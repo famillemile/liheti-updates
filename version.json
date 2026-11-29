@@ -5,13 +5,13 @@
   "channel": "prerelease",
   "release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.65-client.modules",
   "page": "https://famillemile.github.io/liheti-updates/",
-  "android_version_code": 65,
-  "android_version_name": "3.12.65",
+  "android_version_code": 67,
+  "android_version_name": "3.12.67",
   "desktop_release_date": "2026-11-22",
-  "android_release_date": "2026-11-22",
+  "android_release_date": "2026-11-29",
   "build": "20261122-v3.12.65-client.modules",
   "downloads": {
-    "android": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.65-client.modules/LIHETI-GV1-CLIENT-3.12.65.apk",
+    "android": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.67-client-android-ticket/LIHETI-GV1-CLIENT-3.12.67-Android.apk",
     "windows": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.65-client.modules/LIHETI-GV1-CLIENT-Setup-3.12.65.exe",
     "linux": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.65-client.modules/LIHETI-GV1-CLIENT-3.12.65-DESTINATIONS-TICKETS-Linux-x86_64.AppImage",
     "linux_deb": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.65-client.modules/LIHETI-GV1-CLIENT-3.12.65-amd64.deb",
@@ -19,7 +19,7 @@
     "mac_apple": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.65-client.modules/LIHETI-GV1-CLIENT-3.12.65-arm64.zip"
   },
   "checksums": {
-    "android": "6052335cb47482bc2ccddba75b912712beb91bc88bff9ac8b4f80415101cc77c",
+    "android": "29230bc9e97a77a7a0b9bdff8d623c88c7295b530b7d3f3926aea161ebf61648",
     "windows": "111c0de640c4cbe7534afc247a84cf56349d84cab77ad4e6b96d1582274241cb",
     "linux": "11acc798ac9ddfa5a2bd7d8e88508cfa6cba10d2992a0972e2eac6b6230aca08",
     "linux_deb": "fb4ef8a761f26885a9e56e1ad813a09cdeb045dd74ef74ec3d8f2edc97b0bc43",
@@ -27,7 +27,7 @@
     "mac_apple": "61f7622e859a90d7ca0d9dcecf8ca8858534f8c068c3a553519a7c80779bd7d9"
   },
   "labels": {
-    "android": "Android — 3.12.65",
+    "android": "Android — 3.12.67",
     "windows": "Windows — 3.12.65",
     "linux": "Linux AppImage — 3.12.65",
     "linux_deb": "Ubuntu / Debian — 3.12.65",
@@ -39,23 +39,26 @@
     "manifest": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.65-client.modules/SHA256SUMS-DESTINATIONS-TICKETS.txt",
     "windows": "Installateur non signé Authenticode : préversion",
     "linux": "Sans signature GPG",
-    "macos": "ZIP non signés, non notarizés Apple : préversion"
+    "macos": "ZIP non signés, non notarizés Apple : préversion",
+    "android_manifest": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.67-client-android-ticket/SHA256SUMS-CLIENT-ANDROID-3.12.67.txt"
   },
   "notes": {
-    "fr": "Cinq onglets sur ordinateur et cinq modules repliables sur Android. Archivage local avec vérification des délais et des sessions actives. Archives locales vérifiées consultables depuis le tableau de bord.",
-    "mg": "Fizarana dimy amin’ny solosaina sy fizarana dimy azo sokafana sy akatona amin’ny Android. Fitahirizana eo an-toerana miaraka amin’ny fanamarinana ny fe-potoana sy ny fidirana mbola mandeha. Azo jerena ao amin’ny tabilao ny tahiry voamarina.",
-    "en": "Five desktop tabs and five collapsible modules on Android. Local archiving checks expiry windows and active sessions. Verified local archives can be viewed in the dashboard."
+    "fr": "Android 3.12.67 : recherche du code exact dans Utilisateurs et Vendus, y compris hors ligne. Cinq onglets sur ordinateur et cinq modules repliables sur Android. Archivage local avec vérification des délais et des sessions actives. Archives locales vérifiées consultables depuis le tableau de bord.",
+    "mg": "Android 3.12.67: fikarohana kaody marina ao amin’ny Utilisateurs sy Vendus, na tsy mifandray aza ilay mpampiasa. Fizarana dimy amin’ny solosaina sy fizarana dimy azo sokafana sy akatona amin’ny Android. Fitahirizana eo an-toerana miaraka amin’ny fanamarinana ny fe-potoana sy ny fidirana mbola mandeha. Azo jerena ao amin’ny tabilao ny tahiry voamarina.",
+    "en": "Android 3.12.67: exact ticket lookup from Users and Sold, including offline accounts. Five desktop tabs and five collapsible modules on Android. Local archiving checks expiry windows and active sessions. Verified local archives can be viewed in the dashboard."
   },
   "android_update_compatibility": {
     "uninstall_required": false,
     "older_certificate_note": "Certaines anciennes versions peuvent utiliser un autre certificat : sauvegardez les données et vérifiez la compatibilité avant une mise à jour.",
-    "verified_version_code": 65,
-    "certificate_compatible_from_version_code": 36
+    "verified_version_code": 67,
+    "certificate_compatible_from_version_code": 36,
+    "tested_from_version_code": 66
   },
   "desktop_release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.65-client.modules",
   "revision_label": {
     "fr": "Interface à cinq modules",
     "mg": "Fizarana dimy",
     "en": "Five-module interface"
-  }
+  },
+  "android_release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.67-client-android-ticket"
 }
