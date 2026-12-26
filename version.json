@@ -13,17 +13,20 @@
   "downloads": {
     "android": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-Android.apk",
     "windows": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-Windows-x64-Setup.exe",
-    "linux": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-Linux-x86_64.AppImage"
+    "linux": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-Linux-x86_64.AppImage",
+    "mac_apple": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-macOS-arm64.zip"
   },
   "checksums": {
     "android": "93a23059408247617666648b0b1f83154b9a13f575d4247b71188ad5a1f27c59",
     "windows": "b10c237820e55d155065e350a542d41b4377b6dd8018f7e85395cbc26873ce53",
-    "linux": "9c92c2cc857301655d156dad56039274416405f8fe8e05394b830f966a041f0e"
+    "linux": "9c92c2cc857301655d156dad56039274416405f8fe8e05394b830f966a041f0e",
+    "mac_apple": "658b8cc10e470c80521719af58318a052c047e264d6e6d2b256c1eb52684360e"
   },
   "labels": {
     "android": "Android — 3.12.71",
     "windows": "Windows x64 — 3.12.71",
-    "linux": "Linux AppImage — 3.12.71"
+    "linux": "Linux AppImage — 3.12.71",
+    "mac_apple": "macOS Apple Silicon — 3.12.71"
   },
   "signatures": {
     "android_certificate_sha256": "000d5cadff59ad8f5228abcf663c1fc20533bb78fb645ac062394e9b30c1a2cc",
@@ -31,7 +34,7 @@
     "android_manifest": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/SHA256SUMS.txt",
     "windows": "Installateur non signé Authenticode : préversion",
     "linux": "Sans signature GPG",
-    "macos": "Indisponible publiquement"
+    "macos": "Préversion non signée et non notariée ; essai sur Mac restant"
   },
   "notes": {
     "fr": "",
