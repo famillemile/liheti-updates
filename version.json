@@ -5,11 +5,11 @@
   "channel": "prerelease",
   "release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.71-client-protege",
   "page": "https://famillemile.github.io/liheti-updates/",
-  "android_version_code": 71,
+  "android_version_code": 72,
   "android_version_name": "3.12.71",
   "desktop_release_date": "2026-12-26",
   "android_release_date": "2026-12-26",
-  "build": "20261226-client-protege",
+  "build": "20261226-client-protege-usb-reappro",
   "downloads": {
     "android": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-Android.apk",
     "windows": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-Windows-x64-Setup.exe",
@@ -18,11 +18,11 @@
     "mac_intel": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-macOS-x64.zip"
   },
   "checksums": {
-    "android": "93a23059408247617666648b0b1f83154b9a13f575d4247b71188ad5a1f27c59",
-    "windows": "b10c237820e55d155065e350a542d41b4377b6dd8018f7e85395cbc26873ce53",
-    "linux": "9c92c2cc857301655d156dad56039274416405f8fe8e05394b830f966a041f0e",
-    "mac_apple": "658b8cc10e470c80521719af58318a052c047e264d6e6d2b256c1eb52684360e",
-    "mac_intel": "d87864b5f51a1136f0ffdb621e432b8c53aeb303ba2ed8f0ebb657ac5abb942f"
+    "android": "9f275c58f09ab892888d55b3ea6a437cd14b04cc4bba3c27ae344d2ccbb94d21",
+    "windows": "447303493745c56a33d5ea96f50ae4d480e7f9bd85e1d2917ebb9b4e0fdb1891",
+    "linux": "b4a4ff4880248eb4d5ee7f84aec36cd5f19586682ecc725a62b9ddf7cc517b4a",
+    "mac_apple": "14e083b0444969e6a62796f22e3e1c098f13356b95480a89c16ec9be1f8ff498",
+    "mac_intel": "70a1fe176b0448ad35a6dc8a6906220953926cadd3158de9724f69a049dde618"
   },
   "labels": {
     "android": "Android — 3.12.71",
@@ -48,7 +48,7 @@
   "android_release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.71-client-protege",
   "android_update_compatibility": {
     "uninstall_required": false,
-    "verified_version_code": 71,
+    "verified_version_code": 72,
     "tested_from_version_code": 71,
     "certificate_compatible_from_version_code": 36,
     "older_certificate_note": "Certaines anciennes versions peuvent utiliser un autre certificat : sauvegardez les données et vérifiez la compatibilité avant une mise à jour."
