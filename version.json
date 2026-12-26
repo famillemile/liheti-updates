@@ -1,64 +1,50 @@
 {
-  "version": "3.12.65",
-  "date": "2026-11-22",
+  "version": "3.12.71",
+  "date": "2026-12-26",
   "edition": "CLIENT",
   "channel": "prerelease",
-  "release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.65-client.modules",
+  "release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.71-client-protege",
   "page": "https://famillemile.github.io/liheti-updates/",
-  "android_version_code": 67,
-  "android_version_name": "3.12.67",
-  "desktop_release_date": "2026-11-22",
-  "android_release_date": "2026-11-29",
-  "build": "20261122-v3.12.65-client.modules",
+  "android_version_code": 71,
+  "android_version_name": "3.12.71",
+  "desktop_release_date": "2026-12-26",
+  "android_release_date": "2026-12-26",
+  "build": "20261226-client-protege",
   "downloads": {
-    "android": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.67-client-android-ticket/LIHETI-GV1-CLIENT-3.12.67-Android.apk",
-    "windows": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.65-client.modules/LIHETI-GV1-CLIENT-Setup-3.12.65.exe",
-    "linux": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.65-client.modules/LIHETI-GV1-CLIENT-3.12.65-DESTINATIONS-TICKETS-Linux-x86_64.AppImage",
-    "linux_deb": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.65-client.modules/LIHETI-GV1-CLIENT-3.12.65-amd64.deb",
-    "mac_intel": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.65-client.modules/LIHETI-GV1-CLIENT-3.12.65-x64.zip",
-    "mac_apple": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.65-client.modules/LIHETI-GV1-CLIENT-3.12.65-arm64.zip"
+    "android": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-Android.apk",
+    "windows": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-Windows-x64-Setup.exe",
+    "linux": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-Linux-x86_64.AppImage"
   },
   "checksums": {
-    "android": "29230bc9e97a77a7a0b9bdff8d623c88c7295b530b7d3f3926aea161ebf61648",
-    "windows": "111c0de640c4cbe7534afc247a84cf56349d84cab77ad4e6b96d1582274241cb",
-    "linux": "11acc798ac9ddfa5a2bd7d8e88508cfa6cba10d2992a0972e2eac6b6230aca08",
-    "linux_deb": "fb4ef8a761f26885a9e56e1ad813a09cdeb045dd74ef74ec3d8f2edc97b0bc43",
-    "mac_intel": "bb8d48f51d7c5fabbf4b94a92d23755f898676fb697101148852b130fc9802e8",
-    "mac_apple": "61f7622e859a90d7ca0d9dcecf8ca8858534f8c068c3a553519a7c80779bd7d9"
+    "android": "93a23059408247617666648b0b1f83154b9a13f575d4247b71188ad5a1f27c59",
+    "windows": "b10c237820e55d155065e350a542d41b4377b6dd8018f7e85395cbc26873ce53",
+    "linux": "9c92c2cc857301655d156dad56039274416405f8fe8e05394b830f966a041f0e"
   },
   "labels": {
-    "android": "Android — 3.12.67",
-    "windows": "Windows — 3.12.65",
-    "linux": "Linux AppImage — 3.12.65",
-    "linux_deb": "Ubuntu / Debian — 3.12.65",
-    "mac_intel": "macOS Intel — 3.12.65 (ZIP)",
-    "mac_apple": "macOS Apple Silicon — 3.12.65 (ZIP)"
+    "android": "Android — 3.12.71",
+    "windows": "Windows x64 — 3.12.71",
+    "linux": "Linux AppImage — 3.12.71"
   },
   "signatures": {
     "android_certificate_sha256": "000d5cadff59ad8f5228abcf663c1fc20533bb78fb645ac062394e9b30c1a2cc",
-    "manifest": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.65-client.modules/SHA256SUMS-DESTINATIONS-TICKETS.txt",
+    "manifest": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/SHA256SUMS.txt",
+    "android_manifest": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/SHA256SUMS.txt",
     "windows": "Installateur non signé Authenticode : préversion",
     "linux": "Sans signature GPG",
-    "macos": "ZIP non signés, non notarizés Apple : préversion",
-    "android_manifest": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.67-client-android-ticket/SHA256SUMS-CLIENT-ANDROID-3.12.67.txt"
+    "macos": "Indisponible publiquement"
   },
   "notes": {
-    "fr": "Android 3.12.67 : recherche du code exact dans Utilisateurs et Vendus, y compris hors ligne. Cinq onglets sur ordinateur et cinq modules repliables sur Android. Archivage local avec vérification des délais et des sessions actives. Archives locales vérifiées consultables depuis le tableau de bord.",
-    "mg": "Android 3.12.67: fikarohana kaody marina ao amin’ny Utilisateurs sy Vendus, na tsy mifandray aza ilay mpampiasa. Fizarana dimy amin’ny solosaina sy fizarana dimy azo sokafana sy akatona amin’ny Android. Fitahirizana eo an-toerana miaraka amin’ny fanamarinana ny fe-potoana sy ny fidirana mbola mandeha. Azo jerena ao amin’ny tabilao ny tahiry voamarina.",
-    "en": "Android 3.12.67: exact ticket lookup from Users and Sold, including offline accounts. Five desktop tabs and five collapsible modules on Android. Local archiving checks expiry windows and active sessions. Verified local archives can be viewed in the dashboard."
+    "fr": "",
+    "mg": "",
+    "en": ""
   },
+  "desktop_release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.71-client-protege",
+  "android_release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.71-client-protege",
   "android_update_compatibility": {
     "uninstall_required": false,
-    "older_certificate_note": "Certaines anciennes versions peuvent utiliser un autre certificat : sauvegardez les données et vérifiez la compatibilité avant une mise à jour.",
-    "verified_version_code": 67,
+    "verified_version_code": 71,
+    "tested_from_version_code": 71,
     "certificate_compatible_from_version_code": 36,
-    "tested_from_version_code": 66
-  },
-  "desktop_release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.65-client.modules",
-  "revision_label": {
-    "fr": "Interface à cinq modules",
-    "mg": "Fizarana dimy",
-    "en": "Five-module interface"
-  },
-  "android_release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.67-client-android-ticket"
+    "older_certificate_note": "Certaines anciennes versions peuvent utiliser un autre certificat : sauvegardez les données et vérifiez la compatibilité avant une mise à jour."
+  }
 }
