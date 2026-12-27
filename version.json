@@ -1,15 +1,15 @@
 {
   "version": "3.12.71",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "edition": "CLIENT",
   "channel": "prerelease",
   "release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.71-client-protege",
   "page": "https://famillemile.github.io/liheti-updates/",
   "android_version_code": 72,
   "android_version_name": "3.12.71",
-  "desktop_release_date": "2026-12-26",
-  "android_release_date": "2026-12-26",
-  "build": "20261226-client-protege-usb-reappro",
+  "desktop_release_date": "2026-12-27",
+  "android_release_date": "2026-12-27",
+  "build": "20261227-client-protege-journal-dashboard",
   "downloads": {
     "android": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-Android.apk",
     "windows": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-Windows-x64-Setup.exe",
@@ -18,11 +18,11 @@
     "mac_intel": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-macOS-x64.zip"
   },
   "checksums": {
-    "android": "9f275c58f09ab892888d55b3ea6a437cd14b04cc4bba3c27ae344d2ccbb94d21",
-    "windows": "447303493745c56a33d5ea96f50ae4d480e7f9bd85e1d2917ebb9b4e0fdb1891",
-    "linux": "b4a4ff4880248eb4d5ee7f84aec36cd5f19586682ecc725a62b9ddf7cc517b4a",
-    "mac_apple": "14e083b0444969e6a62796f22e3e1c098f13356b95480a89c16ec9be1f8ff498",
-    "mac_intel": "70a1fe176b0448ad35a6dc8a6906220953926cadd3158de9724f69a049dde618"
+    "android": "1044442d3a22f5fc485f4300c57fa0d4da9253288dc3a29e273b6af8e6cffe76",
+    "windows": "e874301af4a66c48998b70166a38864cc54c3c190900a4b9ee20bb0677a33ad2",
+    "linux": "4834b0a21977f2a6e732ad8ccd5960401d51454549d200d0cb67b544c8865f0a",
+    "mac_apple": "812b1bcc0991bbd4d586c368d82705bfb6daa6e851d83e5b6f361bd2bd12ea13",
+    "mac_intel": "699c877bf49e8b9930fcf8eebaa8492a3f3bf46ec47d577fc67fdcb5ef6fa0de"
   },
   "labels": {
     "android": "Android — 3.12.71",
