@@ -9,7 +9,7 @@
   "android_version_name": "3.12.71",
   "desktop_release_date": "2026-12-28",
   "android_release_date": "2026-12-28",
-  "build": "20261228-client-protege-activation-simple",
+  "build": "20261228-client-protege-activation-simple-vip",
   "downloads": {
     "android": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-Android.apk",
     "windows": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-Windows-x64-Setup.exe",
@@ -18,11 +18,11 @@
     "mac_intel": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-macOS-x64.zip"
   },
   "checksums": {
-    "android": "84cc6a2df135889ed6e0fb8cff9891c6623a5f79e80cc06e290adbcad6066881",
-    "windows": "7abe3647c381a6be0dc3b3ee9b57a02133843fa57c054e675fd147d1183ae459",
-    "linux": "c62e9c12daa7a27f27029c8e0fd3a57ab86db1c3c86eeb11b56a1565545df796",
-    "mac_apple": "3ed56007874e8dce911698424c23ac0daba4924db5d02d7768d4a3196a4b4086",
-    "mac_intel": "512bdccaf65d04058c5a25d86d4f48ec8ae0da55c326dbb15fce8aef864de543"
+    "android": "c627c507f64608ea2b28c318369158117168d98de973ebf5fe2894be6ae03379",
+    "windows": "3683f1bfe666877616be565ba656c80bf80fc0716bfe9b77c233cb6f3df2bac7",
+    "linux": "399cbc63d4ac8493b086a41b71c811e014fb392f66f3ae5c897b448ded6fd9b4",
+    "mac_apple": "36dba2da8369d5ac8f886d8ace185d32f2613c9720aac8783408c6eb35d314e9",
+    "mac_intel": "1d663a86a826db22d2c72e6f48a678c64391042f2f94db99f4a0c2324828b878"
   },
   "labels": {
     "android": "Android — 3.12.71",
