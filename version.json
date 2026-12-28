@@ -1,15 +1,15 @@
 {
   "version": "3.12.71",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "edition": "CLIENT",
   "channel": "prerelease",
   "release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.71-client-protege",
   "page": "https://famillemile.github.io/liheti-updates/",
   "android_version_code": 72,
   "android_version_name": "3.12.71",
-  "desktop_release_date": "2026-12-27",
-  "android_release_date": "2026-12-27",
-  "build": "20261227-client-protege-journal-dashboard",
+  "desktop_release_date": "2026-12-28",
+  "android_release_date": "2026-12-28",
+  "build": "20261228-client-protege-activation-simple",
   "downloads": {
     "android": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-Android.apk",
     "windows": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-Windows-x64-Setup.exe",
@@ -18,11 +18,11 @@
     "mac_intel": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-macOS-x64.zip"
   },
   "checksums": {
-    "android": "1044442d3a22f5fc485f4300c57fa0d4da9253288dc3a29e273b6af8e6cffe76",
-    "windows": "e874301af4a66c48998b70166a38864cc54c3c190900a4b9ee20bb0677a33ad2",
-    "linux": "4834b0a21977f2a6e732ad8ccd5960401d51454549d200d0cb67b544c8865f0a",
-    "mac_apple": "812b1bcc0991bbd4d586c368d82705bfb6daa6e851d83e5b6f361bd2bd12ea13",
-    "mac_intel": "699c877bf49e8b9930fcf8eebaa8492a3f3bf46ec47d577fc67fdcb5ef6fa0de"
+    "android": "84cc6a2df135889ed6e0fb8cff9891c6623a5f79e80cc06e290adbcad6066881",
+    "windows": "7abe3647c381a6be0dc3b3ee9b57a02133843fa57c054e675fd147d1183ae459",
+    "linux": "c62e9c12daa7a27f27029c8e0fd3a57ab86db1c3c86eeb11b56a1565545df796",
+    "mac_apple": "3ed56007874e8dce911698424c23ac0daba4924db5d02d7768d4a3196a4b4086",
+    "mac_intel": "512bdccaf65d04058c5a25d86d4f48ec8ae0da55c326dbb15fce8aef864de543"
   },
   "labels": {
     "android": "Android — 3.12.71",
