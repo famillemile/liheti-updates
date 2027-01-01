@@ -1,40 +1,40 @@
 {
-  "version": "3.12.71",
-  "date": "2026-12-28",
+  "version": "3.12.72",
+  "date": "2027-01-02",
   "edition": "CLIENT",
   "channel": "prerelease",
-  "release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.71-client-protege",
+  "release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.72-client-protege",
   "page": "https://famillemile.github.io/liheti-updates/",
-  "android_version_code": 72,
-  "android_version_name": "3.12.71",
-  "desktop_release_date": "2026-12-28",
-  "android_release_date": "2026-12-28",
-  "build": "20261228-client-protege-activation-simple-vip",
+  "android_version_code": 73,
+  "android_version_name": "3.12.72",
+  "desktop_release_date": "2027-01-02",
+  "android_release_date": "2027-01-02",
+  "build": "20270102-client-protege",
   "downloads": {
-    "android": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-Android.apk",
-    "windows": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-Windows-x64-Setup.exe",
-    "linux": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-Linux-x86_64.AppImage",
-    "mac_apple": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-macOS-arm64.zip",
-    "mac_intel": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/LIHETI-Manager-3.12.71-macOS-x64.zip"
+    "android": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.72-client-protege/LIHETI-Manager-3.12.72-Android.apk",
+    "windows": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.72-client-protege/LIHETI-Manager-3.12.72-Windows-x64-Setup.exe",
+    "linux": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.72-client-protege/LIHETI-Manager-3.12.72-Linux-x86_64.AppImage",
+    "mac_apple": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.72-client-protege/LIHETI-Manager-3.12.72-macOS-arm64.zip",
+    "mac_intel": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.72-client-protege/LIHETI-Manager-3.12.72-macOS-x64.zip"
   },
   "checksums": {
-    "android": "c627c507f64608ea2b28c318369158117168d98de973ebf5fe2894be6ae03379",
-    "windows": "3683f1bfe666877616be565ba656c80bf80fc0716bfe9b77c233cb6f3df2bac7",
-    "linux": "399cbc63d4ac8493b086a41b71c811e014fb392f66f3ae5c897b448ded6fd9b4",
-    "mac_apple": "36dba2da8369d5ac8f886d8ace185d32f2613c9720aac8783408c6eb35d314e9",
-    "mac_intel": "1d663a86a826db22d2c72e6f48a678c64391042f2f94db99f4a0c2324828b878"
+    "android": "5cbf3df70af1b3fcb3a2b7a1fee0b897b34e24226f77045950b334186e24d86b",
+    "windows": "9bf81656bbd0b4bb41b6bdfe4c308da47165443382604b8ec71b794ef5eae284",
+    "linux": "e373c7ab82a08ab9895f0a56f7c6e9191ad7f141bf3abbc0cb36ec64c6a42374",
+    "mac_apple": "9d3bb4488b9b3cafa26cda41837efab75a2ef3e1b89dbbccb4c1bbd02fe00805",
+    "mac_intel": "4ab9cf5a7597e1b2d71c0d875736b9f73070f0e661512fb7d1b02fd3cb2db85b"
   },
   "labels": {
-    "android": "Android — 3.12.71",
-    "windows": "Windows x64 — 3.12.71",
-    "linux": "Linux AppImage — 3.12.71",
-    "mac_apple": "macOS Apple Silicon — 3.12.71",
-    "mac_intel": "macOS Intel — 3.12.71"
+    "android": "Android — 3.12.72",
+    "windows": "Windows x64 — 3.12.72",
+    "linux": "Linux AppImage — 3.12.72",
+    "mac_apple": "macOS Apple Silicon — 3.12.72",
+    "mac_intel": "macOS Intel — 3.12.72"
   },
   "signatures": {
     "android_certificate_sha256": "000d5cadff59ad8f5228abcf663c1fc20533bb78fb645ac062394e9b30c1a2cc",
-    "manifest": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/SHA256SUMS.txt",
-    "android_manifest": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.71-client-protege/SHA256SUMS.txt",
+    "manifest": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.72-client-protege/SHA256SUMS.txt",
+    "android_manifest": "https://github.com/famillemile/liheti-updates/releases/download/v3.12.72-client-protege/SHA256SUMS.txt",
     "windows": "Installateur non signé Authenticode : préversion",
     "linux": "Sans signature GPG",
     "macos": "Préversion non signée et non notariée ; essai sur Mac restant"
@@ -44,12 +44,12 @@
     "mg": "",
     "en": ""
   },
-  "desktop_release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.71-client-protege",
-  "android_release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.71-client-protege",
+  "desktop_release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.72-client-protege",
+  "android_release": "https://github.com/famillemile/liheti-updates/releases/tag/v3.12.72-client-protege",
   "android_update_compatibility": {
     "uninstall_required": false,
-    "verified_version_code": 72,
-    "tested_from_version_code": 71,
+    "verified_version_code": 73,
+    "tested_from_version_code": 72,
     "certificate_compatible_from_version_code": 36,
     "older_certificate_note": "Certaines anciennes versions peuvent utiliser un autre certificat : sauvegardez les données et vérifiez la compatibilité avant une mise à jour."
   }
